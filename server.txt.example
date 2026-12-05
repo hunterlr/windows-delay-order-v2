@@ -1,0 +1,5 @@
+# 把本文件复制成 server.txt，放在 exe 同一个目录。
+# 程序启动时读它：第一行 http 接口地址，第二行 websocket 地址。
+# 仓库里不放任何真实服务器地址，用的时候自己填。
+http://your-server/api/
+ws://your-server:6677
